@@ -1,31 +1,31 @@
 {
   "coverage": {
-    "line_catalog_display": "0.1733% (est. 15M)",
+    "line_catalog_display": "0.2868% (est. 15M)",
     "line_catalog_estimate_packages": 15000000,
-    "line_catalog_pct": 0.1733,
-    "target_display": "52.0% (25,998 / 50,000)",
+    "line_catalog_pct": 0.2868,
+    "target_display": "86.0% (43,023 / 50,000)",
     "target_packages": 50000,
-    "target_pct": 52
+    "target_pct": 86
   },
-  "draft": 893512,
+  "draft": 1460304,
   "emojis": 92529,
   "enrichment": {
-    "context_packages": 25998,
+    "context_packages": 43023,
     "context_pct": 100,
     "en_items": 0,
     "en_pct": 0,
-    "has_text_items": 892040,
-    "has_text_pct": 99.8,
-    "motif_items": 891452,
-    "motif_pct": 99.8,
+    "has_text_items": 1458832,
+    "has_text_pct": 99.9,
+    "motif_items": 1458244,
+    "motif_pct": 99.9,
     "reviewed_pct": 0,
-    "style_items": 887797,
-    "style_pct": 99.4
+    "style_items": 1454589,
+    "style_pct": 99.6
   },
-  "packages": 25998,
-  "records": 893512,
+  "packages": 43023,
+  "records": 1460304,
   "reviewed": 0,
   "schema_version": 1,
-  "stickers": 800983,
+  "stickers": 1367775,
   "updated_at": "2026-12-13"
 }
